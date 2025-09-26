@@ -30,3 +30,5 @@ proof_of_work(nickname, "0000")
 
 # 进行 POW 运算，满足 5 个 0 开头的哈希值
 proof_of_work(nickname, "00000")
+
+# chaodawang切换到thinktennis，再次提交
